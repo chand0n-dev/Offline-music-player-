@@ -1,0 +1,15 @@
+PULSEDECK 2.0 — START HERE
+
+1. Keep a backup of your music.
+2. Extract this ZIP.
+3. Open a terminal in the extracted folder.
+4. Run: python -m http.server 8080
+5. Open http://localhost:8080 in a browser.
+6. To enable AI, configure the Node backend in server/README instructions (see README.md).
+
+IMPORTANT:
+- The existing offline player is preserved.
+- AI classification in this release uses filenames/metadata only, not audio listening.
+- Direct folder access varies by browser and is not dependable on Android yet.
+- This is source code, not an installable APK.
+- Do not test physical file moves on your only copy of your music.

@@ -1,0 +1,20 @@
+{
+  "name": "pulsedeck-2",
+  "version": "2.2.0",
+  "private": true,
+  "description": "PulseDeck offline-first music player with personal Gemini music analysis and language/genre smart playlists",
+  "scripts": {
+    "serve": "npx http-server . -p 8080 -c-1",
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0",
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  }
+}
